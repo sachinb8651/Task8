@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+python-dotenv
+langchain-aws
+faiss-cpu
+numpy
+Pillow
+tiktoken
+scikit-learn
+PyPDF2
+
+
